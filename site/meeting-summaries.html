@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Summaries with AI — AI Task Automation Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Meeting Summaries with AI</h1>
+<p style="margin:0;color:#555555;">Turn messy meeting notes into clean summaries with decisions and action items.</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="email-drafts.html">Email drafts</a>
+<a href="meeting-summaries.html">Meeting summaries</a>
+<a href="reminders-shopping-lists.html">Reminders &amp; shopping lists</a>
+<a href="automation-planner.html">Automation planner</a>
+</nav>
+
+<main>
+<h2>The prompt template</h2>
+<p>Copy this into your AI chat, fill in the details, and send it:</p>
+<pre>Turn these meeting notes into a short meeting summary:
+
+Meeting title: [title]
+Date: [date]
+Attendees: [comma-separated names and roles]
+Raw notes: [paste your messy notes here]
+
+Please write a summary with these sections:
+- Decisions: what was decided, as bullet points.
+- Action items: who is doing what, as a checklist with [ ] boxes.
+- Next steps: when the next check-in is, if mentioned.
+
+Use plain language and short paragraphs. Do not invent facts or decisions that are not in the notes.</pre>
+
+<h2>What goes in a good summary</h2>
+<ol>
+<li><strong>Meeting title and date</strong> &mdash; so people can find it later.</li>
+<li><strong>Attendees</strong> &mdash; who was part of the conversation.</li>
+<li><strong>Decisions</strong> &mdash; what was actually decided, not just discussed.</li>
+<li><strong>Action items</strong> &mdash; who is doing what, by when. One owner per item.</li>
+<li><strong>Next steps</strong> &mdash; when the next check-in happens.</li>
+</ol>
+
+<div class="example-box">
+<strong>Sample summary:</strong><br>
+# Meeting summary: Weekly clinic staff check-in<br>
+**Date:** May 12, 2026<br>
+**Attendees:** Jordan Lee (RN), Morgan Patel (RN), Sam Reyes (office manager)<br>
+## Decisions<br>
+- Switch Thursday shift sign-up to a paper sheet at the nurses station.<br>
+- Order two more blood pressure cuffs.<br>
+## Action items<br>
+- [ ] Jordan: print the sign-up sheet by Friday.<br>
+- [ ] Morgan: place the blood pressure cuff order.<br>
+- [ ] Sam: post flu-clinic dates in the waiting room.<br>
+## Next steps<br>
+Next check-in: Tuesday, May 19, 7:15 a.m., break room.
+</div>
+
+<h2>Step by step</h2>
+<ol>
+<li>Jot down rough notes during the meeting (decisions, action items, owners).</li>
+<li>Right after the meeting, open your AI chat tool.</li>
+<li>Paste the template and fill in title, date, attendees, and raw notes.</li>
+<li>Read the summary carefully. Fix wrong names, dates, or decisions.</li>
+<li>Send it to everyone who attended.</li>
+</ol>
+
+<h2>Privacy</h2>
+<p>Never paste patient names or health information into an AI chat. Use placeholders like <code>[Patient name]</code>. This guide is educational &mdash; not medical or legal advice.</p>
+
+<p><a href="../docs/02-meeting-summaries.md">Read the full guide (docs/02-meeting-summaries.md)</a></p>
+
+</main>
+
+<footer>
+<p>Credit: Asdale Dynamics, LLC &mdash; beginner-friendly AI education. Not medical advice. Not legal advice.</p>
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "ai-task-automation-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for automating everyday tasks with AI: email drafts, meeting summaries, reminders, and shopping lists. Plain English, no-code setup, printable planner. By Asdale Dynamics, LLC.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC"
+}

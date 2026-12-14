@@ -1,0 +1,89 @@
+:root {
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #555555;
+  --line: #dddddd;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+}
+
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 24px 0;
+  margin-bottom: 24px;
+}
+
+h1 { font-size: 1.5rem; margin: 0 0 8px 0; font-weight: 700; }
+h2 { font-size: 1.25rem; margin: 32px 0 12px 0; font-weight: 700; }
+h3 { font-size: 1.1rem; margin: 24px 0 8px 0; font-weight: 700; }
+p { margin: 0 0 16px 0; }
+ul, ol { margin: 8px 0 16px 0; padding-left: 24px; }
+li { margin: 4px 0; }
+
+nav a {
+  display: inline-block;
+  margin-right: 16px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover { text-decoration: underline; color: var(--accent-hover); }
+
+a { color: var(--accent); text-decoration: underline; }
+a:visited { color: #6b4fa1; }
+
+pre {
+  background: #f4f4f4;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+  margin: 16px 0;
+}
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+.checklist { list-style: none; padding-left: 0; }
+.checklist li::before { content: "[ ] "; font-weight: bold; margin-right: 6px; }
+
+footer {
+  margin-top: 48px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.example-box {
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  background: #fafafa;
+  padding: 12px 16px;
+  margin: 16px 0;
+  font-size: 0.9rem;
+}
+
+.tone-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+.tone-table th, .tone-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; font-size: 0.9rem; }
+.tone-table th { background: #f4f4f4; font-weight: 700; }
+
+@media (max-width: 600px) {
+  .container { padding: 16px 12px; }
+  nav a { display: block; margin: 8px 0; }
+}
